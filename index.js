@@ -32,6 +32,9 @@ app.use(async (req, res, next) => {
   }
 });
 
+app.get("/", (req, res) => {
+  res.json({ message: "API is running" });
+});
 app.use("/api", require("./routes/api"));
 
 module.exports = app;
